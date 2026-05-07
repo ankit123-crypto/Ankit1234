@@ -11,8 +11,8 @@ Practice Commands:
 git checkout -b feature-test git add . git commit -m “Practice commit”
 git push origin feature-test
 
-Add your name here: _____________________
+Add your name here: Ankit Verma
 
-Add today’s date: _____________________
+Add today’s date: 7-May-2026
 
 Add any notes: _____________________
