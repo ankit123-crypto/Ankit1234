@@ -1,0 +1,18 @@
+GitHub Practice File
+
+1.  Create a new branch called feature-test
+2.  Add a new line below this
+3.  Commit the changes
+4.  Push the branch
+5.  Create a Pull Request
+
+Practice Commands:
+
+git checkout -b feature-test git add . git commit -m “Practice commit”
+git push origin feature-test
+
+Add your name here: _____________________
+
+Add today’s date: _____________________
+
+Add any notes: _____________________
